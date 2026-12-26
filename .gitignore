@@ -1,0 +1,28 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Données du dataset
+data/
+
+# Résultats générés
+outputs/
+
+# Fichiers système et IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires
+*.log
+.pytest_cache/
+
+# Git
+.git/
